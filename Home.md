@@ -1,4 +1,3 @@
-Welcome to the ordinary_kriging wiki!
 # Ordinary Kriging
 
 ## Introduction
